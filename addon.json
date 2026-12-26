@@ -2,6 +2,7 @@
   "description": "Client for TypeSafe's Jev model: typed text/image questions and normalized Box answers",
   "author": "tettou771",
   "license": "MIT",
+  "platforms": ["macos", "windows", "linux"],
   "category": "ai",
   "keywords": [
     "typesafe",
